@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Huellas Vivas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/logo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.ico" alt="Huellas Vivas"></a>
+            </div>
+            
+            <button class="menu-btn" id="menuBtn">☰</button>
+            
+            <nav class="nav" id="nav">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Quiénes somos</a>
+                <a href="proyectos.html">Qué hacemos</a>
+                <a href="contacto.html" class="active">Contacto</a>
+                <a href="voluntariado.html" class="nav-cta nav-cta-blue"><b>SÉ VOLUNTARIO</b></a>
+                <a href="index.html#calculadora" class="nav-cta nav-cta-orange"><b>DONAR</b></a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-small">
+        <h1>Contactanos</h1>
+        <p>Estamos para ayudarte y responder todas tus consultas</p>
+    </section>
+
+    <!-- Contenido -->
+    <section class="contacto-page">
+        <div class="container">
+            <div class="contacto-grid">
+                <!-- Info de contacto -->
+                <div class="contacto-info">
+                    <h2>Información de contacto</h2>
+                    
+                    <div class="contacto-item">
+                        <div class="contacto-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@huellasvivas.org</p>
+                            <p class="small">Respondemos en 24-48 horas</p>
+                        </div>
+                    </div>
+
+                    <div class="contacto-item">
+                        <div class="contacto-icon"><i class="fa-solid fa-mobile"></i></div>
+                        <div>
+                            <h4>Teléfono / WhatsApp</h4>
+                            <p>+54 911 3456 7890</p>
+                            <p class="small">Lunes a viernes 9 a 18hs</p>
+                        </div>
+                    </div>
+
+                    <div class="contacto-item">
+                        <div class="contacto-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Refugio</h4>
+                            <p>Av. Libertador 5432</p>
+                            <p>Ciudad Autónoma de Buenos Aires</p>
+                            <p class="small">Visitas con turno previo</p>
+                        </div>
+                    </div>
+
+                    <div class="contacto-item">
+                        <div class="contacto-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <h4>Horarios de atención</h4>
+                            <p><strong>Lunes a viernes:</strong> 9:00 a 18:00hs</p>
+                            <p><strong>Sábados:</strong> 10:00 a 16:00hs</p>
+                            <p><strong>Emergencias:</strong> 24/7</p>
+                        </div>
+                    </div>
+
+                    <div class="contacto-item">
+                        <div class="contacto-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Línea de rescate</h4>
+                            <p>+54 911 9999 8888</p>
+                            <p class="small">Solo para emergencias de animales</p>
+                        </div>
+                    </div>
+
+                    <h3 style="margin-top: 40px;">Seguinos en redes</h3>
+                    <div class="redes-contacto">
+                        <a href="https://instagram.com" target="_blank" class="red-item"><i class="fa-brands fa-instagram"></i> Instagram: @HuellasVivasunidas</a>
+                        <a href="https://facebook.com" target="_blank" class="red-item"><i class="fa-brands fa-facebook"></i> Facebook: /HuellasVivasrefugio</a>
+                        <a href="https://youtube.com" target="_blank" class="red-item"><i class="fa-brands fa-youtube"></i> YouTube: Huellas Vivas ONG</a>
+                    </div>
+
+                    <div class="faq-section" style="margin-top: 40px;">
+                        <h3>Preguntas Frecuentes</h3>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                ¿Cómo puedo hacer una donación? <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                Podés donar a través de la aplicación interactiva en el Home Page o haciendo click <a href="index.html#calculadora">AQUI</a>, o contactándonos directamente.
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                ¿Emiten recibos fiscales? <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                Sí, emitimos recibos oficiales para todas las donaciones superiores a $10,000 ARS.
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                ¿Cómo puedo ser voluntario? <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                Completá el formulario en la sección "SÉ VOLUNTARIO" y te contactaremos.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <div class="contacto-form">
+                    <div class="form-box">
+                        <h3>Envianos un mensaje</h3>
+                        <p>Completá el formulario y te responderemos a la brevedad.</p>
+
+                        <form id="contactoForm">
+                            <div class="form-group">
+                                <label for="nombre">Nombre completo *</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="motivo">Motivo de contacto *</label>
+                                <select id="motivo" name="motivo" required>
+                                    <option value="">Seleccioná un motivo</option>
+                                    <option value="adopcion">Quiero adoptar</option>
+                                    <option value="voluntariado">Consulta sobre voluntariado</option>
+                                    <option value="donacion">Información sobre donaciones</option>
+                                    <option value="rescate">Reportar animal en peligro</option>
+                                    <option value="colaboracion">Propuesta de colaboración empresarial</option>
+                                    <option value="general">Consulta general</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="asunto">Asunto *</label>
+                                <input type="text" id="asunto" name="asunto" required placeholder="Breve descripción del tema">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Escribí tu consulta o mensaje aquí..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="newsletter">
+                                    Quiero recibir el newsletter mensual
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="privacidad" required>
+                                    Acepto la política de privacidad
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-cta" id="submitBtn">Enviar mensaje</button>
+
+                            <div id="formMessage" class="form-message"></div>
+                            
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div>
+                <img src="assets/logo.ico" alt="Huellas Vivas">
+                <p>Por la dignidad y bienestar de cada animal.</p>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-envelope"></i> info@huellasvivas.org</p>
+                <p><i class="fa-solid fa-mobile"></i> +54 911 3456 7890</p>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Libertador 5432, CABA</p>
+            </div>
+            <div>
+                <h4>Seguinos</h4>
+                <p>
+                    <a href="https://instagram.com" target="_blank">Instagram</a> | 
+                    <a href="https://facebook.com" target="_blank">Facebook</a> | 
+                    <a href="https://youtube.com" target="_blank">YouTube</a>
+                </p>
+            </div>
+        </div>
+        <p class="copy">&copy; 2025 Huellas Vivas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        emailjs.init("Me7Y_RhbpCKMDVS2v");
+        
+        document.getElementById("contactoForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            
+            const submitBtn = document.getElementById("submitBtn");
+            const formMessage = document.getElementById("formMessage");
+            
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Enviando...";
+            formMessage.textContent = "";
+            
+            emailjs.sendForm("service_84khxrr", "template_97lagf1", this)
+                .then(function(response) {
+                    formMessage.className = "form-message success";
+                    formMessage.textContent = "✅ ¡Mensaje enviado! Te responderemos pronto.";
+                    document.getElementById("contactoForm").reset();
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = "Enviar mensaje";
+                }, function(error) {
+                    formMessage.className = "form-message error";
+                    formMessage.textContent = "❌ Error: " + (error.text || "Intentá de nuevo");
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = "Enviar mensaje";
+                    console.error("Error:", error);
+                });
+        });
+    </script>
+</body>
+</html>

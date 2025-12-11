@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huellas Vivas | Refugio de Perros y Gatos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/logo.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.ico" alt="Huellas Vivas"></a>
+            </div>
+            
+            <button class="menu-btn" id="menuBtn">☰</button>
+            
+            <nav class="nav" id="nav">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="nosotros.html">Quiénes somos</a>
+                <a href="proyectos.html">Qué hacemos</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="voluntariado.html" class="nav-cta nav-cta-blue"><b>SÉ VOLUNTARIO</b></a>
+                <a href="index.html#calculadora" class="nav-cta nav-cta-orange"><b>DONAR</b></a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>En Huellas Vivas rescatamos, cuidamos y buscamos hogares para quienes más lo necesitan</h1>
+            <p>Trabajamos cada día para darles una <strong>segunda oportunidad</strong> a perros y gatos abandonados en todo el país.</p>
+            <a href="index.html#calculadora" class="btn btn-cta">QUIERO DONAR</a>
+        </div>
+        
+        <div class="hero-stats">
+            <div class="stat">
+                <div class="stat-number" data-target="1500">0</div>
+                <div class="stat-label">Animales rescatados</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" data-target="800">0</div>
+                <div class="stat-label">Adopciones exitosas</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" data-target="150">0</div>
+                <div class="stat-label">Animales en refugio</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="proyectos">
+        <div class="container">
+            <h2>Nuestros proyectos</h2>
+            
+            <div class="cards">
+                <!-- Card 1: Nueva Vida -->
+                <div class="card">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="assets/nuevavida1-mobile.jpg">
+                        <img src="assets/nuevavida1.jpg" alt="Operativo Nueva Vida - rescate de 87 animales en zona sur de Buenos Aires con rehabilitación integral y adopciones responsables">
+                    </picture>
+                    <h3><a href="proyecto-nueva-vida.html">Operativo "Nueva Vida"</a></h3>
+                    <p>Operación de rescate de 6 meses en zona norte con 87 animales rescatados y 58 adopciones exitosas.</p>
+                    <span class="badge">87 rescates | 58 adopciones</span>
+                    <a href="proyecto-nueva-vida.html" class="btn-ver-mas">Ver más →</a>
+                </div>
+
+                <!-- Card 2: Villa Esperanza -->
+                <div class="card">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="assets/esperanza1-mobile.jpg">
+                        <img src="assets/esperanza1.jpg" alt="Proyecto Villa Esperanza - intervención comunitaria con castración masiva gratuita, rescate y adopciones responsables en el barrio">
+                    </picture>
+                    <h3><a href="proyecto-villa-esperanza.html">Barrio Seguro Villa Esperanza</a></h3>
+                    <p>Intervención comunitaria integral con rescate, castración masiva y adopciones en Villa Esperanza.</p>
+                    <span class="badge">146 castraciones | 31 adopciones</span>
+                    <a href="proyecto-villa-esperanza.html" class="btn-ver-mas">Ver más →</a>
+                </div>
+
+                <!-- Card 3: Luján -->
+                <div class="card">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="assets/lujan1-mobile.jpg">
+                        <img src="assets/inundacioneslujan.jpeg" alt="Operativo Inundaciones Luján - rescate de emergencia de 47 animales durante inundaciones históricas en 72 horas continuas">
+                    </picture>
+                    <h3><a href="proyecto-lujan.html">Emergencia Inundaciones Luján</a></h3>
+                    <p>Operativo de emergencia durante inundaciones en Luján. 72 horas de rescate coordinado salvando 47 vidas.</p>
+                    <span class="badge">47 animales rescatados</span>
+                    <br>
+                    <a href="proyecto-lujan.html" class="btn-ver-mas">Ver más →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colaborar -->
+    <section class="colaborar">
+        <div class="container">
+            <h2>Vos podés ser parte</h2>
+            <p>Cada día seguimos adelante gracias a voluntarios y personas que generosamente aportan su tiempo y recursos.</p>
+            
+            <div class="cards">
+                <div class="card-simple">
+                    <div class="icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Voluntario</h3>
+                    <a href="voluntariado.html" class="btn btn-outline">Sumarme</a>
+                </div>
+
+                <div class="card-simple">
+                    <div class="icon"><i class="fas fa-donate"></i></div>
+                    <h3>Donar dinero</h3>
+                    <a href="#calculadora" class="btn btn-outline">Donar ahora</a>
+                </div>
+
+                <div class="card-simple">
+                    <div class="icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>Contacto</h3>
+                    <a href="contacto.html" class="btn btn-outline">Contactar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora -->
+    <section class="calculadora" id="calculadora">
+        <div class="container">
+            <h2>Calculá el impacto y doná por una causa justa</h2>
+            <p>Descubrí cuántos animales podés ayudar con tu donación</p>
+            
+            <div class="calc-box">
+                <div class="amount">
+                    <span>$</span>
+                    <span id="amount">10000</span>
+                </div>
+                
+                <input type="range" id="slider" min="1000" max="100000" value="10000" step="1000">
+                
+                <div class="labels">
+                    <span>$1.000</span>
+                    <span>$100.000</span>
+                </div>
+
+                <div class="results">
+                    <div class="result">
+                        <div class="result-icon"><i class="fas fa-drumstick-bite"></i></div>
+                        <div class="result-num" id="food">2</div>
+                        <div class="result-text">Gatos y Perros alimentados por 1 mes</div>
+                        <small>Cada $5.000 = 1 animal</small>
+                    </div>
+
+                    <div class="result">
+                        <div class="result-icon"><i class="fa-solid fa-pills"></i></div>
+                        <div class="result-num" id="medicine">1</div>
+                        <div class="result-text">Gatos y Perros con medicina</div>
+                        <small>Cada $10.000 = 1 animal</small>
+                    </div>
+                </div>
+
+                <p id="message">Con <strong>$10.000</strong> podés alimentar a <strong>2 animales</strong> por un mes y darle medicina a <strong>1 animal</strong></p>
+                
+                <button id="btnDonar" class="btn btn-cta">Donar ahora</button>
+            </div>
+            
+            <!-- Donaciones Recientes -->
+            <div class="donaciones-recientes">
+                <h4><i class="fa-solid fa-box-heart"></i>Donaciones Recientes</h4>
+                <p class="donaciones-subtitle">Últimas 10 donaciones</p>
+                <div id="listaDonaciones" class="lista-donaciones-horizontal">
+                    <p class="no-donaciones">Sé el primero en donar hoy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h3>Suscribite a nuestro boletín mensual</h3>
+            <form id="newsletterForm">
+                <input type="email" id="email" placeholder="Tu correo electrónico" required>
+                <button type="submit" class="btn btn-orange">Suscribirme</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div>
+                <img src="assets/logo.ico" alt="Huellas Vivas">
+                <p>Por la dignidad y bienestar de cada animal.</p>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-envelope"></i> info@huellasvivas.org</p>
+                <p><i class="fa-solid fa-mobile"></i> +54 911 3456 7890</p>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Libertador 5432, CABA</p>
+            </div>
+            <div>
+                <h4>Seguinos</h4>
+                <p>
+                    <a href="https://instagram.com" target="_blank">Instagram</a> | 
+                    <a href="https://facebook.com" target="_blank">Facebook</a> | 
+                    <a href="https://youtube.com" target="_blank">YouTube</a>
+                </p>
+            </div>
+        </div>
+        <p class="copy">&copy; 2025 Huellas Vivas</p>
+    </footer>
+
+    <!-- Popup de Confirmación -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <button class="close" id="closePopup">&times;</button>
+            <h3>¡Gracias por suscribirte!</h3>
+            <p>Recibirás nuestras novedades en tu correo.</p>
+        </div>
+    </div>
+
+    <!-- Popup Simple Informativo -->
+    <div class="popup-simple" id="popupSimple">
+        <div class="popup-simple-content">
+            <button class="close-simple" id="closeSimple">&times;</button>
+            <h4>¿Querés recibir nuestras novedades?</h4>
+            <p>Suscribite al newsletter mensual con historias de rescate y cómo podés ayudar.</p>
+            <form id="popupNewsletterForm" class="popup-simple-form">
+                <input type="email" placeholder="Tu email" required>
+                <div class="popup-simple-buttons">
+                    <button type="submit" class="btn-popup-submit">Suscribirme</button>
+                    <button type="button" class="btn-popup-close" id="btnCloseSimple">No, gracias</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

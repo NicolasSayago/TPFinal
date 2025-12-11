@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voluntariado | Huellas Vivas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/logo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.ico" alt="Huellas Vivas"></a>
+            </div>
+            
+            <button class="menu-btn" id="menuBtn">☰</button>
+            
+            <nav class="nav" id="nav">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Quiénes somos</a>
+                <a href="proyectos.html">Qué hacemos</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="voluntariado.html" class="nav-cta nav-cta-blue active"><b>SÉ VOLUNTARIO</b></a>
+                <a href="index.html#calculadora" class="nav-cta nav-cta-orange"><b>DONAR</b></a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-small">
+        <h1>Sumate como voluntario</h1>
+        <p>Tu tiempo y compromiso pueden salvar vidas</p>
+    </section>
+
+    <!-- Contenido -->
+    <section class="voluntariado-page">
+        <div class="container">
+            <div class="voluntariado-grid">
+                <!-- Info -->
+                <div class="voluntariado-info">
+                    <h2>¿Por qué necesitamos voluntarios?</h2>
+                    <p>Huellas Vivas funciona gracias a más de 80 voluntarios que dedican su tiempo a cuidar, pasear, alimentar y socializar a los animales del refugio. Sin ellos, sería imposible mantener la calidad de atención que brindamos.</p>
+
+                    <h3>Áreas de voluntariado</h3>
+
+                    <div class="area-voluntariado">
+                        <h4><i class="fa-solid fa-dog"></i> Cuidado directo de animales</h4>
+                        <p>Paseo de perros, socialización de gatos, limpieza de espacios, preparación de alimentos. <strong>Requiere:</strong> Disponibilidad mínima 4 horas semanales, compromiso de 6 meses.</p>
+                    </div>
+
+                    <div class="area-voluntariado">
+                        <h4><i class="fa-solid fa-bell"></i> Equipo de rescate</h4>
+                        <p>Intervención en emergencias, traslados, primeros auxilios. <strong>Requiere:</strong> Capacitación previa (3 meses), disponibilidad para guardias, vehículo propio deseable.</p>
+                    </div>
+
+                    <div class="area-voluntariado">
+                        <h4><i class="fa-solid fa-bullhorn"></i> Comunicación y redes</h4>
+                        <p>Gestión de redes sociales, diseño gráfico, fotografía de animales para difusión. <strong>Requiere:</strong> Conocimientos de diseño o community management, trabajo remoto posible.</p>
+                    </div>
+
+                    <div class="area-voluntariado">
+                        <h4><i class="fa-regular fa-clipboard"></i> Administración</h4>
+                        <p>Gestión de donaciones, registros, organización de eventos. <strong>Requiere:</strong> Conocimientos administrativos, Excel básico.</p>
+                    </div>
+
+                    <div class="area-voluntariado">
+                        <h4><i class="fa-solid fa-briefcase"></i> Eventos y fundraising</h4>
+                        <p>Organización de jornadas de adopción, campañas de recaudación. <strong>Requiere:</strong> Habilidades de organización, disponibilidad fines de semana.</p>
+                    </div>
+
+                    <h3>¿Qué te brindamos?</h3>
+                    <ul>
+                        <li>✅ Capacitación completa en el área que elijas</li>
+                        <li>✅ Seguro de accidentes durante actividades</li>
+                        <li>✅ Certificado de voluntariado (válido para CV)</li>
+                        <li>✅ Remera identificatoria</li>
+                        <li>✅ Experiencia inolvidable</li>
+                        <li>✅ Comunidad de personas con valores compartidos</li>
+                    </ul>
+
+                    <h3>Requisitos generales</h3>
+                    <ul>
+                        <li>Mayor de 18 años (menores con autorización de padres)</li>
+                        <li>Compromiso mínimo de 6 meses</li>
+                        <li>Disponibilidad de al menos 4 horas semanales</li>
+                        <li>Amor por los animales y respeto por protocolos</li>
+                        <li>Responsabilidad y puntualidad</li>
+                    </ul>
+                </div>
+
+                <!-- Formulario -->
+                <div class="voluntariado-form">
+                    <div class="form-box">
+                        <h3>Formulario de inscripción</h3>
+                        <p>Completá el formulario y nos pondremos en contacto con vos en las próximas 48 horas.</p>
+
+                        <form id="voluntarioForm">
+                            <div class="form-group">
+                                <label for="nombre">Nombre completo *</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefono">Teléfono *</label>
+                                <input type="tel" id="telefono" name="telefono" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="edad">Edad *</label>
+                                <input type="number" id="edad" name="edad" min="16" max="100" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="zona">Zona de residencia *</label>
+                                <input type="text" id="zona" name="zona" placeholder="Ej: CABA, Zona Norte, Zona Oeste" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="area">Área de interés *</label>
+                                <select id="area" name="area" required>
+                                    <option value="">Seleccioná un área</option>
+                                    <option value="cuidado">Cuidado directo de animales</option>
+                                    <option value="rescate">Equipo de rescate</option>
+                                    <option value="comunicacion">Comunicación y redes</option>
+                                    <option value="admin">Administración</option>
+                                    <option value="eventos">Eventos y fundraising</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="disponibilidad">Disponibilidad horaria *</label>
+                                <select id="disponibilidad" name="disponibilidad" required>
+                                    <option value="">Seleccioná tu disponibilidad</option>
+                                    <option value="manana">Mañanas (9-13hs)</option>
+                                    <option value="tarde">Tardes (14-18hs)</option>
+                                    <option value="findes">Fines de semana</option>
+                                    <option value="flexible">Flexible</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experiencia">Experiencia previa con animales</label>
+                                <textarea id="experiencia" name="experiencia" rows="4" placeholder="Contanos si tuviste mascotas, trabajaste en refugios, etc."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="motivacion">¿Por qué querés ser voluntario? *</label>
+                                <textarea id="motivacion" name="motivacion" rows="4" required placeholder="Contanos qué te motiva a sumarte"></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="compromiso" required>
+                                    Confirmo que puedo comprometerme por al menos 6 meses
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="terminos" required>
+                                    Acepto los términos y condiciones del voluntariado
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-cta" id="submitBtn">Enviar solicitud</button>
+
+                            <div id="formMessage" class="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div>
+                <img src="assets/logo.ico" alt="Huellas Vivas">
+                <p>Por la dignidad y bienestar de cada animal.</p>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-envelope"></i> info@huellasvivas.org</p>
+                <p><i class="fa-solid fa-mobile"></i> +54 911 3456 7890</p>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Libertador 5432, CABA</p>
+            </div>
+            <div>
+                <h4>Seguinos</h4>
+                <p>
+                    <a href="https://instagram.com" target="_blank">Instagram</a> | 
+                    <a href="https://facebook.com" target="_blank">Facebook</a> | 
+                    <a href="https://youtube.com" target="_blank">YouTube</a>
+                </p>
+            </div>
+        </div>
+        <p class="copy">&copy; 2025 Huellas Vivas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        emailjs.init("Me7Y_RhbpCKMDVS2v");
+        
+        document.getElementById('voluntarioForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = document.getElementById('submitBtn');
+            const formMessage = document.getElementById('formMessage');
+            
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Enviando...';
+            formMessage.textContent = '';
+            
+            emailjs.sendForm('service_84khxrr', 'template_gm76ow8', this)
+                .then(function(response) {
+                    formMessage.className = 'form-message success';
+                    formMessage.textContent = '✅ ¡Solicitud enviada! Nos contactaremos pronto.';
+                    document.getElementById('voluntarioForm').reset();
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Enviar solicitud';
+                }, function(error) {
+                    formMessage.className = 'form-message error';
+                    formMessage.textContent = '❌ Error: ' + (error.text || 'Intentá de nuevo');
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Enviar solicitud';
+                    console.error('Error:', error);
+                });
+        });
+    </script>
+</body>
+</html>
