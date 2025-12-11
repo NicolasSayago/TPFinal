@@ -1,11 +1,4 @@
-/* ===================================
-   HUELLAS VIVAS - JAVASCRIPT FINAL
-   5 componentes: Menu, Contador, Calculadora, Donaciones, Popup
-=================================== */
-
-// ===================================
-// 1. MENÚ HAMBURGUESA
-// ===================================
+// MENÚ HAMBURGUESA
 document.addEventListener('DOMContentLoaded', function() {
     const menuBtn = document.getElementById('menuBtn');
     const nav = document.getElementById('nav');
@@ -32,9 +25,9 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// ===================================
-// 2. CONTADOR ANIMADO (Hero Stats)
-// ===================================
+
+// CONTADOR ANIMADO HERO STATS 
+
 function animateCounter() {
     const counters = document.querySelectorAll('.stat-number');
     
@@ -58,14 +51,13 @@ function animateCounter() {
     });
 }
 
-// Activar contador cuando se carga la página de inicio
+
 if (document.querySelector('.hero-stats')) {
     window.addEventListener('load', animateCounter);
 }
 
-// ===================================
-// 3. CALCULADORA DE DONACIONES
-// ===================================
+// CALCULADORA
+
 const slider = document.getElementById('slider');
 const amountDisplay = document.getElementById('amount');
 const foodDisplay = document.getElementById('food');
@@ -102,9 +94,8 @@ if (slider && amountDisplay) {
     }
 }
 
-// ===================================
-// 4. DONACIONES RECIENTES (localStorage)
-// ===================================
+// DONACIONES RECIENTES (localStorage)
+
 const ciudadesArgentinas = [
     'Buenos Aires', 'Córdoba', 'Rosario', 'Mendoza', 'San Miguel de Tucumán',
     'La Plata'
@@ -157,9 +148,9 @@ if (document.getElementById('listaDonaciones')) {
     mostrarDonaciones();
 }
 
-// ===================================
-// 5. POPUP NEWSLETTER (sessionStorage)
-// ===================================
+
+// 5. POPUP NEWSLETTER
+
 const popup = document.getElementById('popup');
 const closePopup = document.getElementById('closePopup');
 const newsletterForm = document.getElementById('newsletterForm');
